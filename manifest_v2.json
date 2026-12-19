@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "gjz120918_00001",
+    "restype": "res_pack",
+    "name": "温柔铁山药字体",
+    "description": "完全免费，更改字体所用",
+    "preview": [
+      "media/IMG_20261219_113928.png",
+      "media/1797651725485_edit_55618551017531.png",
+      "media/1797651723345_edit_55624611819300.png"
+    ],
+    "icon": "media/Screenshot_20261219_114522_edit_55771876738254.jpg",
+    "cover": "media/specimen_edit_55716318779473.png",
+    "author": [
+      {
+        "name": "hh43641",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电求赞助",
+      "url": "https://afdian.com/a/hh43641",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb11nfc": {
+      "version": "1",
+      "file_name": "downloads/温柔铁山药字体资源包.crpack",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1",
+      "file_name": "downloads/温柔铁山药字体资源包.crpack",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
